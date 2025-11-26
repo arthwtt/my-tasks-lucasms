@@ -62,4 +62,4 @@ README.md                  # Documentação do projeto
 - GO
 - Javascript
 - Docker
-- PostgreSQL
+
